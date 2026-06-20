@@ -1,0 +1,28 @@
+# Environment
+.env
+.env.local
+.env.*.local
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets
+*.pem
+keys/
+secrets/
+
+# Claude (share workflow commands; keep machine-local settings out)
+.claude/*
+!.claude/commands/
+
+# planning/ is tracked (workflow handoff docs shared so the wf-* flow is portable)
+PR.md
+node_modules
